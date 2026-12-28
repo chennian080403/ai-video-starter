@@ -1,15 +1,11 @@
-花再 · AI 一人公司实战工具开源包
+﻿联系花再
 ====================================
 
-【怎么快速上手】
-不用自己啃代码或背命令，把解压后的整个文件夹发给你的 AI 助手
-（Claude Code / Codex / Pi / Kimi Code 等），说一句「照着里面的 README 帮我装好」就行。
+- 个人微信号：CHYS043（有什么需求请备注一下）
+- 微信个人二维码：在同目录下「花再微信二维码.png」
+- 个人网站（实战笔记与资产货架）：https://huazaiai.com
+- 更多免费开源工具：https://huazaiai.com/opensource/
+- AI 实战社群（199/年）：https://huazaiai.com/community/
 
-【联系花再】
-- 个人微信号：CHYS043（加好友备注「开源」或「博客」）
-- 微信二维码：直接扫同目录下的「花再微信二维码.png」
-- 个人网站与实战笔记：https://huazaiai.com
-- 更多开源工具箱：https://huazaiai.com/opensource/
-- 199/年 AI 实战社群与工具库：https://huazaiai.com/community/
-
-用着顺手欢迎发给身边的朋友，卡在哪了也可以随时加微信聊。
+觉得好用，可以发给身边的朋友；
+卡在哪了，随时加微信交流。
